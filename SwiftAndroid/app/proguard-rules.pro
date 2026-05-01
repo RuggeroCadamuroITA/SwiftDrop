@@ -1,0 +1,6 @@
+-keep class com.example.swiftandroid.viewmodel.** { *; }
+-keepnames class kotlinx.coroutines.internal.MainDispatcherFactory {}
+-keepnames class kotlinx.coroutines.CoroutineExceptionHandler {}
+-keepattributes *Annotation*, InnerClasses
+-keep class androidx.compose.** { *; }
+-dontwarn androidx.compose.**

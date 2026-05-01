@@ -1,0 +1,5 @@
+customtkinter>=5.2.0
+Pillow>=10.0.0
+qrcode[pil]>=7.4
+# Per Bluetooth su Windows:
+# pybluez>=0.23  ← decommenta dopo aver installato MS C++ Build Tools
